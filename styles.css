@@ -1,0 +1,127 @@
+/* Fuente */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Fondo general */
+body{
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* FONDO TECNOLÓGICO */
+    background: linear-gradient(135deg, #0b1220, #1b2b45, #23395d);
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Contenedor principal */
+.carta{
+    width: 900px;
+    padding: 60px;
+    border-radius: 25px;
+
+    /* Efecto Platinado */
+    background: linear-gradient(145deg, #eef2f7, #cfd8e3);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.35),
+        inset 0 0 12px rgba(255,255,255,0.4);
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Contenedor del logo */
+.logo{
+    background: #1a2233;
+    padding: 25px 40px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 0 auto 60px auto;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.3),
+        inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+/* Imagen del logo */
+.logo img{
+    width: 320px;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 6px 10px rgba(0,0,0,0.35));
+}
+
+/* Información */
+.info{
+    font-size: 22px;
+    color: #10233f;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.info strong{
+    font-weight: 700;
+}
+
+/* Título */
+h1{
+    font-family: 'Orbitron', sans-serif;
+    font-size: 48px;
+    color: #1565c0;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Linea decorativa */
+h1::after{
+    content: "";
+    display: block;
+    width: 380px;
+    height: 4px;
+    margin-top: 15px;
+    border-radius: 10px;
+
+    background: linear-gradient(to right, #1565c0, #64b5f6);
+}
+
+/* Texto principal */
+.contenido{
+    font-size: 24px;
+    color: #1f2937;
+    line-height: 1.8;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+/* Despedida */
+.despedida{
+    font-size: 24px;
+    line-height: 2;
+    color: #10233f;
+}
+
+.despedida strong{
+    font-weight: 700;
+}
+
+/* Firma */
+.firma{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.firma img{
+    width: 340px;
+    opacity: 0.95;
+
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+}

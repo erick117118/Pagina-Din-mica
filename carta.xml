@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empleado>
+    <nombre>Erick</nombre>
+    <apellidos>Medina Paredes</apellidos>
+    <departamento>Desarrollo Web</departamento>
+</empleado>
